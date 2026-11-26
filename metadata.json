@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA — Interactive 3D Universe",
+  "description": "Explore a procedural 3D WebGL universe with GLSL planetary atmospheres, dynamic star lighting, hidden cosmic relics, and interactive planetary experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
